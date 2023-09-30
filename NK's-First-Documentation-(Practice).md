@@ -52,5 +52,6 @@ In this section, you provide the steps that the users need to follow to achieve 
 ### Result
 *In this section, you provide information on the expected result after the user performs the steps of the task. It expresses the desired goal that you intend to offer to your end users.*
 ### Example
+In this section, provide example on performing the steps to achieve the expected result.
 ## Reference
 ### Summary
