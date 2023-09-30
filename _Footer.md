@@ -1,0 +1,1 @@
+*This message is intended to work like a message in the footer*
