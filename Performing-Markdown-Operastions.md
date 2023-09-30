@@ -10,9 +10,9 @@ This Task includes my practice of linking an image, webpage, YouTube video, etc
 ## 2. Creating a new paragraph
 
 This is the first paragraph of the content
---- 
+
 This is the second paragraph of the content
----
+
 This is the third paragraph of the content
 
 
