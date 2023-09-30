@@ -44,9 +44,13 @@ To make your work easier, there are several templates that represent the differe
 
 ## Task
 ### Summary
+*In this section, you provide __a brief summary of the task or procedure information__ you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page.*
 ### Prerequisites
+_In this section, you provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
 ### Steps
+In this section, you provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform.
 ### Result
+*In this section, you provide information on the expected result after the user performs the steps of the task. It expresses the desired goal that you intend to offer to your end users.*
 ### Example
 ## Reference
 ### Summary
