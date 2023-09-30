@@ -1,1 +1,1 @@
-*This message is intended to work like a message in the footer*
+To get the most persuasive and converting content for your website, get in touch with hello@writerindemands.com
