@@ -40,7 +40,7 @@ To make your work easier, there are several templates that represent the differe
 *In this section, you provide the **details related to your conceptual information**. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details. An image is worth a thousand words. A video is even more effective.* 
 
 ### Example
-*In this section, you provide **an example of the conceptual information** you plan to provide. A specific example often helps your users better understand a concept without even reading other parts of your document.*
+*In this section, you provide **an example of the conceptual information** you plan to provide. A specific example often helps your users better understand a concept without even reading other parts of your document. Therefore, pay special attention to this section to convey your message clearly yet quickly*
 
 ## Task
 ### Summary
