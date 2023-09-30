@@ -34,12 +34,13 @@ To make your work easier, there are several templates that represent the differe
 ## Concept
 
 ### Summary
-*In this section, you provide a brief summary of the **conceptual information** you plan to provide. This should allow the users to understand what they will find on this page.*
+*In this section, you provide a brief summary of the **conceptual information** you plan to provide. This should allow the users to understand what they will find on this page. Many of the users of the documentation just read the summary section to get the idea of your documentation*
 
 ### Detailed Overview
 *In this section, you provide the **details related to your conceptual information**. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details. An image is worth a thousand words. A video is even more effective.* 
 
 ### Example
+*In this section, you provide **an example of the conceptual information** you plan to provide. A specific example often helps your users better understand a concept without even reading other parts of your document.*
 
 ## Task
 ### Summary
