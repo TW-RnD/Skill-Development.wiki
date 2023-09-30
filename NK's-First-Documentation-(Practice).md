@@ -24,9 +24,21 @@ Here you can find a set of good examples that you can practice and leverage to *
 # Templates
 To make your work easier, there are several templates that represent the different information types you can use to write your software documentation. When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
 
+
+| Information Type | Description |
+| --- | --- |
+| Concept | Use it to provide conceptual information, answering the question "What/Where/Who?" |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or any other type of information |
+
 ## Concept
+
 ### Summary
+*In this section, you provide a brief summary of the **conceptual information** you plan to provide. This should allow the users to understand what they will find on this page.*
+
 ### Detailed Overview
+In this section, you provide the **details related to your conceptual information**. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details. An image is worth a thousand words. A video is even more effective. 
+
 ### Example
 
 ## Task
