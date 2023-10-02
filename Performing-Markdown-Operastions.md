@@ -41,7 +41,7 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 Here I am putting a YT video by Ryan on TW Interview Questions
 <div align="left">
       <a href="https://www.youtube.com/watch?v=pa0CQ7Gnb8w">
-         <img src="https://img.youtube.com/vi/pa0CQ7Gnb8w/0.jpg" style="width:20%;">
+         <img src="https://img.youtube.com/vi/pa0CQ7Gnb8w/0.jpg" style="width:100%;">
       </a>
 </div>
 
