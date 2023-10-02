@@ -22,6 +22,13 @@ This is the first paragraph of the content
    
   This is the third paragraph of the content
 
+---
+
+## Adding Links in Markdown
+### Adding a Regular Link
+For more info about Markdown syntax, [visit this Wikipedia page](https://en.wikipedia.org/wiki/Markdown)
+
+
 ## Linking an image from your PC desktop
 
 
