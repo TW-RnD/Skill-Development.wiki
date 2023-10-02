@@ -37,6 +37,7 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 1. [Beautiful and Clever Parrot](https://www.pexels.com/photo/rose-ring-parakeet-135940/)
 2. [Parrot](https://www.shutterstock.com/image-photo/female-high-grass-wearing-yellow-rain-1563520540)
+3. ![Parakeet Image]((https://www.pexels.com/photo/rose-ring-parakeet-135940/))
 
 ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
 
