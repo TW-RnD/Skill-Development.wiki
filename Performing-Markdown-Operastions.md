@@ -25,16 +25,16 @@ This is the first paragraph of the content
 
 ---
 
-## Adding Links in Markdown:
+## 3. Adding Links in Markdown:
 ### Adding a Regular Link
 For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.wikipedia.org/wiki/Markdown)
 
 
-## Linking an image (tought by Jordon)
+## 4. Linking an image (tought by Jordon)
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
-## Linking an image to your documents (from online portals):
+## 5. Linking an image to your documents (from online portals):
 
 1. [Beautiful and Clever Parrot](https://www.pexels.com/photo/rose-ring-parakeet-135940/)
 
@@ -50,12 +50,13 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 7. ![My Unicorn](https://github.com/unicorn.png).
 
-## Linking to images in a repository
+## 6. Linking to images in a repository
 
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+1. [[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+2. [[https://github.com/TW-RnD/Skill-Development/]]
 
 
-## Link creation
+## 7. Link creation
 [Click this Wikipedia link](https://en.wikipedia.org/wiki/Markdown)
 
 
@@ -63,7 +64,7 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 
 
-## Adding a YouTube Video to your documents:
+## 8. Adding a YouTube Video to your documents:
 Here I am putting a YT video by Ryan on TW Interview Questions
 <div align="left">
       <a href="https://www.youtube.com/watch?v=pa0CQ7Gnb8w">
