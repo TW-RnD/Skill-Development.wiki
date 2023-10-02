@@ -42,7 +42,7 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 3. ![Parakeet Image](https://www.canva.com/design/DAD71CoxuiI/ZbxOTtGAGz-E0GMHiyuaLw/edit)
 
-4. ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
+4. [Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
 
 5. ![Screenshot](https://myoctocat.com/assets/images/base-octocat.svg)
 
@@ -52,8 +52,8 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 ## 6. Linking to images in a repository
 
-1. [[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
-2. [[https://github.com/TW-RnD/Skill-Development/]]
+1. ![[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+2. [[https://github.com/TW-RnD/Skill-Development/blob/main/1.png]]
 
 
 ## 7. Link creation
