@@ -29,7 +29,14 @@ This is the first paragraph of the content
 For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.wikipedia.org/wiki/Markdown)
 
 
+## Linking an image (tought by Jordon)
+
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
 ## Linking an image from your PC desktop to your documents:
+1. ![Beautiful and Clever Parrot](https://www.pexels.com/photo/rose-ring-parakeet-135940/)
+2. ![Parrot](https://www.pexels.com/photo/rose-ring-parakeet-135940/)
+
 ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
 
 
