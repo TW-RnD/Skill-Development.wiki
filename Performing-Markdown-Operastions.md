@@ -34,6 +34,7 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
+
 ## 5. Linking an image to your documents (from online portals):
 
 1. [Beautiful and Clever Parrot](https://www.pexels.com/photo/rose-ring-parakeet-135940/)
@@ -52,15 +53,16 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 ## 6. Linking to images in a repository
 
-1. ![[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+1. ![Octocat](https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png)
 2. [[https://github.com/TW-RnD/Skill-Development/blob/main/1.png]]
+3. ![Writer In Demand Log](https://github.com/TW-RnD/Skill-Development/blob/main/1.png)
 
 
 ## 7. Link creation
 [Click this Wikipedia link](https://en.wikipedia.org/wiki/Markdown)
 
-
-
+## 8. Creating Line break
+Some text<br>some more text
 
 
 
