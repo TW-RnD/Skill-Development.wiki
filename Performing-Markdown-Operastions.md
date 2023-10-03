@@ -27,7 +27,7 @@ This is the third paragraph of the content
 ## 2. Creating a Line Break
 ### i. One way
  This is the first paragraph of the content<br>This is the second paragraph of the content<br> This is the third paragraph of the content
-<br>
+
 
 ### ii. Another way
 Some text<br>some more text
@@ -44,6 +44,7 @@ Here I am putting a YT video by Ryan on TW Interview Questions
          <img src="https://img.youtube.com/vi/pa0CQ7Gnb8w/0.jpg" style="width:100%;">
       </a>
 </div>
+
 
 ### Linking an image (tought by Jordon)
 
@@ -66,7 +67,7 @@ Here I am putting a YT video by Ryan on TW Interview Questions
 
 7. ![My Unicorn](https://github.com/unicorn.png).
 
-# 6. Linking to images in a repository
+# Linking to images in a repository
 
 1. ![Octocat](https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png)
 2. [[https://github.com/TW-RnD/Skill-Development/blob/main/1.png]]
@@ -75,14 +76,11 @@ Here I am putting a YT video by Ryan on TW Interview Questions
 5. ![Parrot](https://github.com/TW-RnD/Skill-Development/blob/main/pexels-creativebin-135940.jpg)
 
 
-# 7. Link creation
+# Link creation
 [Click this Wikipedia link](https://en.wikipedia.org/wiki/Markdown)
 
 
-# 8.
-
-
-# 9. Creating Task List
+# Creating Task List
 - [ ] [Task \#1](https://www.proprofskb.com/blog/project-documentation-guide/)
 - [ ] Task #2
 - [ ] Task \#3
