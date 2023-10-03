@@ -9,7 +9,10 @@ This is the second paragraph of the content
 
 This is the third paragraph of the content
 
-
+## Creating Task List
+- [ ] Task \#1
+- [ ] Task #2
+- [ ] Task \#3
 
 
 ## 2. Creating a Line Break
