@@ -13,6 +13,7 @@ This is the third paragraph of the content
 
 
 ## 2. Creating a Line Break
+### i. One way
 This is the first paragraph of the content   
 
 ---
@@ -24,6 +25,10 @@ This is the first paragraph of the content
   This is the third paragraph of the content
 
 ---
+
+### ii. Another way
+Some text<br>some more text
+
 
 ## 3. Adding Links in Markdown:
 ### Adding a Regular Link
@@ -61,8 +66,7 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 ## 7. Link creation
 [Click this Wikipedia link](https://en.wikipedia.org/wiki/Markdown)
 
-## 8. Creating Line break
-Some text<br>some more text
+## 8. 
 
 
 
