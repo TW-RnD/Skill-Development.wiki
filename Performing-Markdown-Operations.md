@@ -76,7 +76,7 @@ Here I am putting a YT video by Ryan on TW Interview Questions
 5. ![Parrot](https://github.com/TW-RnD/Skill-Development/blob/main/pexels-creativebin-135940.jpg "Optional title")
 
 
-# Link creation
+# Creating Link 
 [Click this Wikipedia link](https://en.wikipedia.org/wiki/Markdown)
 
 
