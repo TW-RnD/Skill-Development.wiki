@@ -10,7 +10,7 @@ This is the second paragraph of the content
 This is the third paragraph of the content
 
 ## Creating Task List
-- [ ] Task \#1
+- [ ] [Task \#1](https://www.proprofskb.com/blog/project-documentation-guide/)
 - [ ] Task #2
 - [ ] Task \#3
 
