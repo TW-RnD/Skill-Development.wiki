@@ -2,9 +2,12 @@
 1. [Overview](#Overview)
    - 1.1 [Creating a new paragraph](#1-creating-a-new-paragraph)
    - 1.2 [Creating a Line Break](#2-creating-a-line-break)
-
-
-2. [My topic subtitle](#my-topic-subtitle)
+     - i. [One Way](#i-one-way)
+     - ii. [Another Way](#ii-another-way)
+    
+2. [Adding Links in Markdown:](#adding-links-in-markdown)
+   - 2.1 [Adding a Regular Link](#1-adding-a-regular-link)
+   - 2.2 [Adding a YouTube Video to your documents](##2-adding-a-youtube-video-to-your-documents)
 
 
 # Overview
@@ -18,36 +21,33 @@ This is the second paragraph of the content
 
 This is the third paragraph of the content
 
-## Creating Task List
-- [ ] [Task \#1](https://www.proprofskb.com/blog/project-documentation-guide/)
-- [ ] Task #2
-- [ ] Task \#3
-
 
 ## 2. Creating a Line Break
 ### i. One way
-This is the first paragraph of the content   
-
+ This is the first paragraph of the content   
 ---
-
  This is the second paragraph of the content
-
 ---
-   
-  This is the third paragraph of the content
-
+ This is the third paragraph of the content
 ---
 
 ### ii. Another way
 Some text<br>some more text
 
 
-## 3. Adding Links in Markdown:
-### Adding a Regular Link
+# Adding Links in Markdown:
+## 1. Adding a Regular Link
 For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.wikipedia.org/wiki/Markdown)
 
+## 2. Adding a YouTube Video to your documents:
+Here I am putting a YT video by Ryan on TW Interview Questions
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=pa0CQ7Gnb8w">
+         <img src="https://img.youtube.com/vi/pa0CQ7Gnb8w/0.jpg" style="width:100%;">
+      </a>
+</div>
 
-## 4. Linking an image (tought by Jordon)
+## 3. Linking an image (tought by Jordon)
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
@@ -68,25 +68,21 @@ For more info about Markdown syntax, [**visit this Wikipedia page**](https://en.
 
 7. ![My Unicorn](https://github.com/unicorn.png).
 
-## 6. Linking to images in a repository
+# 6. Linking to images in a repository
 
 1. ![Octocat](https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png)
 2. [[https://github.com/TW-RnD/Skill-Development/blob/main/1.png]]
 3. ![Writer In Demand Log](https://github.com/TW-RnD/Skill-Development/blob/main/1.png)
 
 
-## 7. Link creation
+# 7. Link creation
 [Click this Wikipedia link](https://en.wikipedia.org/wiki/Markdown)
 
-## 8. 
+
+# 8.
 
 
-
-## 8. Adding a YouTube Video to your documents:
-Here I am putting a YT video by Ryan on TW Interview Questions
-<div align="left">
-      <a href="https://www.youtube.com/watch?v=pa0CQ7Gnb8w">
-         <img src="https://img.youtube.com/vi/pa0CQ7Gnb8w/0.jpg" style="width:100%;">
-      </a>
-</div>
-
+# 9. Creating Task List
+- [ ] [Task \#1](https://www.proprofskb.com/blog/project-documentation-guide/)
+- [ ] Task #2
+- [ ] Task \#3
