@@ -1,5 +1,9 @@
 # Table of Contents
 1. [Overview](#Overview)
+   - 1.1 [Creating a new paragraph](#1-creating-a-new-paragraph)
+   - 1.2 [Creating a Line Break](#2-creating-a-line-break)
+
+
 2. [My topic subtitle](#my-topic-subtitle)
 
 
