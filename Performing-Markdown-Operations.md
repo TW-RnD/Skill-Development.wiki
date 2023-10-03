@@ -81,9 +81,15 @@ Here I am putting a YT video by Ryan on TW Interview Questions
 
 
 # Creating Task List
-- [ ] [Task \#1](https://www.proprofskb.com/blog/project-documentation-guide/)
+- [x] [Task \#1](https://www.proprofskb.com/blog/project-documentation-guide/)
 - [ ] Task #2
 - [ ] Task \#3
+
+# This is also Task List
+- [x] #739
+- [ ] https://github.com/octo-org/octo-repo/issues/740
+- [ ] Add delight to the experience when all tasks are complete :tada:
+
 
 # Creating Email Link
 [writerindemand369@gmail.com](mailto:writerindemand369@gmail.com)
