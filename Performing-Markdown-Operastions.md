@@ -13,7 +13,7 @@
 
 
 # Overview
-This Task includes my practice of formatting, editing, linking an image, webpage, YouTube video, etc
+This Task includes my practice of formatting, editing, linking an image, web page, YouTube video, etc
 
 ## 1. Creating a new paragraph
 
