@@ -71,6 +71,8 @@ Here I am putting a YT video by Ryan on TW Interview Questions
 1. ![Octocat](https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png)
 2. [[https://github.com/TW-RnD/Skill-Development/blob/main/1.png]]
 3. ![Writer In Demand Log](https://github.com/TW-RnD/Skill-Development/blob/main/1.png)
+4. [[https://github.com/TW-RnD/Skill-Development/blob/main/pexels-creativebin-135940.jpg]]
+5. ![Parrot](https://github.com/TW-RnD/Skill-Development/blob/main/pexels-creativebin-135940.jpg)
 
 
 # 7. Link creation
