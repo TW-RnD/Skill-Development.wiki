@@ -1,15 +1,15 @@
 # Table of Contents
 1. [**Overview:**](#Overview)
-   - 1.1 [Creating a new paragraph](#1-creating-a-new-paragraph)
-   - 1.2 [Creating a Line Break](#2-creating-a-line-break)
-     - i. [One Way](#i-one-way)
-     - ii. [Another Way](#ii-another-way)
+   - 1.1. [Creating a new paragraph](#1-creating-a-new-paragraph)
+   - 1.2. [Creating a Line Break](#2-creating-a-line-break)
+     - 1.2.1. [One Way](#i-one-way)
+     - 1.2.2. [Another Way](#ii-another-way)
     
 2. [__Adding Links in Markdown:__](#adding-links-in-markdown)
-   - 2.1 [Adding a Regular Link](#1-adding-a-regular-link)
-   - 2.2 [Adding a YouTube Video to your documents](##2-adding-a-youtube-video-to-your-documents)
-     - i. [Linking an image (tought by Jordon)](#linking-an-image-tought-by-jordon)
-     - ii. [Linking an image to your documents (from online portals)](#linking-an-image-to-your-documents-from-online-portals)
+   - 2.1. [Adding a Regular Link](#1-adding-a-regular-link)
+   - 2.2. [Adding a YouTube Video to your documents](##2-adding-a-youtube-video-to-your-documents)
+     - 2.2.1. [Linking an image (tought by Jordon)](#linking-an-image-tought-by-jordon)
+     - 2.2.2. [Linking an image to your documents (from online portals)](#linking-an-image-to-your-documents-from-online-portals)
 
 
 # Overview
