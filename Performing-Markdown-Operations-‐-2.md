@@ -29,8 +29,10 @@ Do you want to [see something fun][www.zombo.com]?
 
 Well, do I have [the website for you][www.stumbleupon.com]!
 
-## #. Creating Reference Link
-![The founding father][Father]
+## #. Creating Reference Images
+   1. ![The founding father][Father]
+   2. ![Black cat][Black]
+   3. ![Orange cat][Orange]   
 
 
 
@@ -42,4 +44,8 @@ Well, do I have [the website for you][www.stumbleupon.com]!
 
    
 ### Tag for the purpose of Reference Link 
+
 [Father]: http://octodex.github.com/images/founding-father.jpg
+[Black]: https://upload.wikimedia.org/wikipedia/commons/a/a3/81_INF_DIV_SSI.jpg
+[Orange]: http://icons.iconarchive.com/icons/google/noto-emoji-animals-nature/256/22221-cat-icon.png
+
