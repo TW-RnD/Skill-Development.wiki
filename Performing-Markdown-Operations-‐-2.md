@@ -29,11 +29,17 @@ Do you want to [see something fun][www.zombo.com]?
 
 Well, do I have [the website for you][www.stumbleupon.com]!
 
-## #. Creating Images
+## #. Creating Reference Link
+![The founding father][Father]
+
+
+
+## ##. Creating Images
    1. ![A Pretty Tiger](https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg)
    2. ![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
+
+
+
    
-### Heading 3
-#### Heading 4
-##### Heading 5
-###### Heading 6
+### Tag for the purpose of Reference Link 
+[Father]: http://octodex.github.com/images/founding-father.jpg
