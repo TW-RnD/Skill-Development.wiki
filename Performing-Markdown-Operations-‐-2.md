@@ -17,7 +17,15 @@ The Latest News from [the BBC](www.bbc.com/news)
 
 ## 5. Blockquotes
 I am just showing how the blockqiuotes show in the Markdown rendered wiki pages. <br>
-Here is the example:
+Here are some examples:
+
+  Example 1. 
+> "In a few moments he was barefoot, his stockings folded in his pockets and his
+  canvas shoes dangling by their knotted laces over his shoulders and, picking a
+  pointed salt-eaten stick out of the jetsam among the rocks, he clambered down
+  the slope of the breakwater."
+
+  Example 2.
 
  > His words seemed to have struck some deep chord in his own nature. Had he spoken
 of himself, of himself as he was or wished to be? Stephen watched his face for some
