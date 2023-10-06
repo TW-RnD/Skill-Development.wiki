@@ -15,8 +15,23 @@
 ## 4. Making links within headings
 The Latest News from [the BBC](www.bbc.com/news)
 
+## 5. Blockquotes
+I am just showing how the blockqiuotes show in the Markdown rendered wiki pages. <br>
+Here is the example:
 
-## 5. Adding Reference Link
+ > His words seemed to have struck some deep chord in his own nature. Had he spoken
+of himself, of himself as he was or wished to be? Stephen watched his face for some
+moments in silence. A cold sadness was there. He had spoken of himself, of his own
+loneliness which he feared.
+ >
+ > —Of whom are you speaking? Stephen asked at length.
+ >
+ > Cranly did not answer.
+
+Now that we have covered the topic "how to put blockquotes in your document, I hope you have got a good understanding of the same"
+
+
+## #. Adding Reference Link
 Here's [a link to something else]:[www.github.com]. <br>
      Here's [yet another link]:[www.google.com]. <br>
      And now back to [the first link](www.github.com).
@@ -29,14 +44,14 @@ Do you want to [see something fun][www.zombo.com]?
 
 Well, do I have [the website for you][www.stumbleupon.com]!
 
-## #. Creating Reference Images
+## ##. Creating Reference Images
    1. ![The founding father][Father]
    2. ![Black cat][Black]
    3. ![Orange cat][Orange]   
 
 
 
-## ##. Creating Images
+## ###. Creating Images
    1. ![A Pretty Tiger](https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg)
    2. ![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
 
