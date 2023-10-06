@@ -1,4 +1,4 @@
-# Formatting Heading 
+# Practicing Markdown Elements
 
 ## 1. Italicizing part of heading
 #### Colombian Symbolism in One Hundred Years of Solitude
@@ -38,6 +38,12 @@ loneliness which he feared.
 
 Now that we have covered the topic "how to put blockquotes in your document, I hope you have got a good understanding of the same"
 
+
+## 6. Paragraphs
+We pictured the meek mild creatures where  
+They dwelt in their strawy pen,  
+Nor did it occur to one of us there  
+To doubt they were kneeling then.
 
 ## #. Adding Reference Link
 Here's [a link to something else]:[www.github.com]. <br>
