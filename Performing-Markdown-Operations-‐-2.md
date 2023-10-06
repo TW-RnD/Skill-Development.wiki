@@ -16,7 +16,7 @@
 The Latest News from [the BBC](www.bbc.com/news)
 
 
-## Adding Reference Link
+## 5. Adding Reference Link
 Here's [a link to something else]:[www.github.com]. <br>
      Here's [yet another link]:[www.google.com]. <br>
      And now back to [the first link](www.github.com).
@@ -29,8 +29,10 @@ Do you want to [see something fun][www.zombo.com]?
 
 Well, do I have [the website for you][www.stumbleupon.com]!
 
-
-## Heading 2
+## #. Creating Images
+   1. ![A Pretty Tiger](https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg)
+   2. ![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
+   
 ### Heading 3
 #### Heading 4
 ##### Heading 5
