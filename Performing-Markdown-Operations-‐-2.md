@@ -56,6 +56,21 @@ To doubt they were kneeling then.
 
    Basically, take the same guidance as above: don't be messy, but if you are, clean it up!  
 
+## 8. Quoting Codes
+   I. Use `git status` to list all new or modified files that haven't yet been committed.
+
+   II. Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
+
+## 9. Supported color models
+The background color is `#ffffff` for light mode and `#000000` for dark mode.
+
+
+
 ## #. Adding Reference Link
 Here's [a link to something else]:[www.github.com]. <br>
      Here's [yet another link]:[www.google.com]. <br>
