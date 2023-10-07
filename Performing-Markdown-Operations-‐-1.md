@@ -67,13 +67,15 @@ Here I am putting a YT video by Ryan on TW Interview Questions
 
 7. ![My Unicorn](https://github.com/unicorn.png).
 
-# Linking to images in a repository
+# Linking to images in a repository - - Part 1
 
-  1. Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle. ![Here is the octocat](https://myoctocat.com/assets/images/base-octocat.svg)
+  1. Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle. 
+![Here is the octocat](https://myoctocat.com/assets/images/base-octocat.svg)
 
-## Linking to images in a repository
+## Linking to images in a repository - Part 2
 
-2. ![Octocat](https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png)
+2. Another screenshot of octocat.    
+![Octocat](https://myoctocat.com/assets/images/base-octocat.svg)
 
 3. ![Writer In Demand Log](https://github.com/TW-RnD/Skill-Development/blob/main/1.png)
 
