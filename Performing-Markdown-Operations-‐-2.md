@@ -1,6 +1,6 @@
-# Practicing Markdown Elements
+# Practicing Markdown Formatting Elements
 
-## 1. Italicizing part of heading
+## 1. Italicizing some part of the heading
 #### Colombian Symbolism in One Hundred Years of Solitude
 
 #### Here's some words about the book _One Hundred Years..._.
@@ -66,7 +66,12 @@ git add
 git commit
 ```
 
-## 9. Supported color models
+## 9. Creating relative Link
+For information on **Performing Markdown Operations ‐ 1**, [click the link here](https://github.com/TW-RnD/Skill-Development/wiki/Performing-Markdown-Operations-%E2%80%90-1)
+
+
+
+## #. Supported color models
 The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
 `rgb(R,G,B)`
