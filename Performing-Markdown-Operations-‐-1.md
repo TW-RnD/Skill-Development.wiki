@@ -69,11 +69,19 @@ Here I am putting a YT video by Ryan on TW Interview Questions
 
 # Linking to images in a repository
 
-1. ![Octocat](https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png)
-2. [[https://github.com/TW-RnD/Skill-Development/blob/main/1.png]]
+  1. Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle. ![Here is the octocat](https://myoctocat.com/assets/images/base-octocat.svg)
+
+## Linking to images in a repository
+
+2. ![Octocat](https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png)
+
 3. ![Writer In Demand Log](https://github.com/TW-RnD/Skill-Development/blob/main/1.png)
+
 4. [[https://github.com/TW-RnD/Skill-Development/blob/main/pexels-creativebin-135940.jpg]]
+
 5. ![Parrot](https://github.com/TW-RnD/Skill-Development/blob/main/pexels-creativebin-135940.jpg "Optional title")
+
+6. [[https://github.com/TW-RnD/Skill-Development/blob/main/1.png]]
 
 
 # Creating Link 
