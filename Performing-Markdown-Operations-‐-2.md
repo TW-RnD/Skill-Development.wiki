@@ -69,7 +69,29 @@ git commit
 ## 9. Creating relative Link
 For information on **Performing Markdown Operations ‐ 1**, [click the link here](https://github.com/TW-RnD/Skill-Development/wiki/Performing-Markdown-Operations-%E2%80%90-1)
 
+## 10. Adding comments (Tha is used for personal reference)
+(For Personal Reference, to take notice of something in the future, not to show others)   
+Here's a codeblock to see what the comment syntax looks like
 
+[//]: # (This syntax works like a comment, and won't appear in any output.)
+[//]: # (It’s a little bizarre, but it works with MacDown and Pandoc.)
+
+## 11. Hiding content with comments
+
+You can tell GitHub to hide content from the rendered Markdown by placing the content in an HTML comment.
+
+<!-- This content will not appear in the rendered Markdown -->
+
+
+## 12. Ignoring Markdown formatting
+
+You can tell GitHub to ignore (or escape) Markdown formatting by using \ before the Markdown character.
+
+Let's rename \*our-new-project\* to \*our-old-project\*.
+
+## 13.
+## 14. 
+## 15.
 
 ## #. Supported color models
 The background color is `#ffffff` for light mode and `#000000` for dark mode.
