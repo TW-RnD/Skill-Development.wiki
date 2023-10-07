@@ -69,6 +69,8 @@ git commit
 ## 9. Supported color models
 The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
+`rgb(R,G,B)`
+
 `rgb(9, 105, 218)`
 
 
