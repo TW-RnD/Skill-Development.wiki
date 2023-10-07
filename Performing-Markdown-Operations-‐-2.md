@@ -99,9 +99,12 @@ Well, do I have [the website for you][www.stumbleupon.com]!
 
 
 
-## ###. Creating Images
-   1. ![A Pretty Tiger](https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg)
-   2. ![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
+## ###. Creating Images   
+ [//]: # (Need to rework and confirm that the Alt Text does not appear if done as instructed by Markdown. It's working only after prefixing extra text that you want to show as Alt Text)
+   1. Aha! A Pretty Tiger   
+ ![A Pretty Tiger](https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg)
+   2. Benjamin Bannekat   
+ ![Benjamin Bannekat](https://octodex.github.com/images/bannekat.png)
 
 
 
